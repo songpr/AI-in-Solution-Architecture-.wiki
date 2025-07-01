@@ -1,10 +1,12 @@
 AI-Accelerated Cloud Solutions: A LINE Webhook Case Study
 A presentation on accelerating cloud solutions with AI, formatted for GitHub.
+
 Slide 1: Title Slide
 Accelerating Cloud Solutions with AI
 A Case Study: From Requirement to Production-Ready LINE Webhook in Under 10 Hours
 (Your Name/Team Name)
 (July 1, 2025)
+
 Slide 2: The Project: A Modern Webhook Architecture
  * Goal: Build a secure, scalable, and cost-effective cloud backend for the LINE Messaging API.
  * The Architecture: A robust, event-driven, serverless design on Azure.
